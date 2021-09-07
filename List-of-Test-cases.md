@@ -16,3 +16,20 @@
 |  14 | testMakeCoffeePurchaseLessThanCost()  | Test make coffee purchase less than cost  | 7 |   
 |  15 | testMakeCoffeePurchaseEqualToCost()  | Test make coffee purchase equal to cost | 7  |   
 |  16 | testMakeCoffeeWithNotEnoughInventory()  | Test make coffee when have not enough inventory  | 7  |  
+|  17 | testMakeCoffeeWithNullRecipe() | Test make coffee with null recipe | 7  |  
+|  18 | testSetChocolate() | Test set chocolate | 8  | 
+|  19 | testAddChocolate() | Test add chocolate | 8  | 
+|  20 | testAddNegativeChocolate() | Test add chocolate with negative number | 8  | 
+|  21 | testAddChocolateWithNotNumber() | Test add chocolate with non number | 8  | 
+|  22 | testSetCoffee() | Test set coffee | 8  | 
+|  23 | testAddCoffee() | Test add coffee | 8  | 
+|  24 | testAddNegativeCoffee() | Test add coffee with negative number | 8  | 
+|  25 | testAddCoffeeWithNotNumber() | Test add coffee with non number | 8  | 
+|  26 | testSetMilk() | Test set coffee | 8  | 
+|  27 | testAddMilk() | Test add coffee | 8  | 
+|  28 | testAddNegativeMilk() | Test add coffee with negative number | 8  | 
+|  29 | testAddMilkWithNotNumber() | Test add coffee with non number | 8  | 
+|  30 | testSetSugar() | Test set coffee | 8  | 
+|  31 | testAddSugar() | Test add coffee | 8  | 
+|  32 | testAddNegativeSugar() | Test add coffee with negative number | 8  | 
+|  33 | testAddSugarWithNotNumber() | Test add coffee with non number | 8  | 
